@@ -6,7 +6,7 @@ public:
         while(right<n){
            mp[nums[right]]++;
             if(mp.size()>2){
-               while(mp.size()>2){
+                if(mp.size()>2){
                 mp[nums[left]]--;
                 if(mp[nums[left]]==0) mp.erase(nums[left]);
                 left++;
