@@ -7,9 +7,7 @@ public:
         for(int i=0;i<k;i++) mp[t[i]]++;
         while(right<n){
             mp[s[right]]--;
-            if(mp[s[right]]>=0){
-                count++;
-            }
+            if(mp[s[right]]>=0) count++;
            while(count==k){
             if(right-left+1 < min_len){
                 min_len=right-left+1;
