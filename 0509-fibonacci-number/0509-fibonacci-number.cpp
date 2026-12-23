@@ -2,12 +2,13 @@ class Solution {
 public:
     int fib(int n) {
         if(n==0) return 0;
-        vector<int>dp(n+1,-1);
-        dp[0]=0;
-        dp[1]=1;
+        int p1=0,p2=1;
+        int curr=0;
         for(int i=2;i<=n;i++){
-            dp[i]=dp[i-1]+dp[i-2];
+            curr=p1+p2;
+            p1=p2;
+            p2=curr;
         }
-        return dp[n];
+        return p2;;
     }
 };
