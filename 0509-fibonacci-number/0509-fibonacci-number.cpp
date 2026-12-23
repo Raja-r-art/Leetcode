@@ -1,11 +1,13 @@
 class Solution {
 private:
-int func(int n){
+int func(int n,vector<int>&dp){
     if(n<=1) return n;
-    return func(n-1)+func(n-2);
+    if(dp[n]!=-1) return dp[n];
+    return func(n-1,dp)+func(n-2,dp);
 }
 public:
     int fib(int n) {
-        return func(n);
+        vector<int>dp(n+1,-1);
+        return func(n,dp);
     }
 };
