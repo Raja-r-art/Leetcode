@@ -1,13 +1,17 @@
 class Solution {
    
 public:
-    int func(int n,vector<int>& dp){
+    int func(int n){
+        int p1=1,p2=1,curr=0;
         if(n<=1) return 1;
-        if(dp[n]!=-1) return dp[n];
-        return dp[n]=func(n-1,dp)+func(n-2,dp);
+        for(int i=2;i<=n;i++){
+           curr=p1+p2;
+           p1=p2;
+           p2=curr;
+        }
+        return p2;
     }
     int climbStairs(int n) {
-        vector<int>dp(n+1,-1);
-        return func(n,dp);
+        return func(n);
     }
 };
