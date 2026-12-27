@@ -366,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Raja-r-art/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0547-number-of-provinces](https://github.com/Raja-r-art/Leetcode/tree/master/0547-number-of-provinces) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -468,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Raja-r-art/Leetcode/tree/master/0079-word-search) |
+| [0547-number-of-provinces](https://github.com/Raja-r-art/Leetcode/tree/master/0547-number-of-provinces) |
 | [1992-find-all-groups-of-farmland](https://github.com/Raja-r-art/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Memoization
 |  |
@@ -478,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Raja-r-art/Leetcode/tree/master/0322-coin-change) |
+| [0547-number-of-provinces](https://github.com/Raja-r-art/Leetcode/tree/master/0547-number-of-provinces) |
 | [1992-find-all-groups-of-farmland](https://github.com/Raja-r-art/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Knapsack Problem
 |  |
@@ -607,4 +610,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Raja-r-art/Leetcode/tree/master/0239-sliding-window-maximum) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/Raja-r-art/Leetcode/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
