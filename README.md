@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Raja-r-art/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Raja-r-art/Leetcode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Raja-r-art/Leetcode/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/Raja-r-art/Leetcode/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Raja-r-art/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Raja-r-art/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Raja-r-art/Leetcode/tree/master/0219-contains-duplicate-ii) |
@@ -312,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Raja-r-art/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/Raja-r-art/Leetcode/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/Raja-r-art/Leetcode/tree/master/0085-maximal-rectangle) |
+| [0200-number-of-islands](https://github.com/Raja-r-art/Leetcode/tree/master/0200-number-of-islands) |
 | [0980-unique-paths-iii](https://github.com/Raja-r-art/Leetcode/tree/master/0980-unique-paths-iii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Raja-r-art/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Simulation
@@ -366,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Raja-r-art/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/Raja-r-art/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Raja-r-art/Leetcode/tree/master/0547-number-of-provinces) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -469,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Raja-r-art/Leetcode/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/Raja-r-art/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Raja-r-art/Leetcode/tree/master/0547-number-of-provinces) |
 | [1992-find-all-groups-of-farmland](https://github.com/Raja-r-art/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Memoization
@@ -479,6 +483,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Raja-r-art/Leetcode/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/Raja-r-art/Leetcode/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/Raja-r-art/Leetcode/tree/master/0547-number-of-provinces) |
 | [1992-find-all-groups-of-farmland](https://github.com/Raja-r-art/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
