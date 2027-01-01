@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/Raja-r-art/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0980-unique-paths-iii](https://github.com/Raja-r-art/Leetcode/tree/master/0980-unique-paths-iii) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Raja-r-art/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
+| [0994-rotting-oranges](https://github.com/Raja-r-art/Leetcode/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/Raja-r-art/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Raja-r-art/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1357-apply-discount-every-n-orders](https://github.com/Raja-r-art/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
@@ -317,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Raja-r-art/Leetcode/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Raja-r-art/Leetcode/tree/master/0733-flood-fill) |
 | [0980-unique-paths-iii](https://github.com/Raja-r-art/Leetcode/tree/master/0980-unique-paths-iii) |
+| [0994-rotting-oranges](https://github.com/Raja-r-art/Leetcode/tree/master/0994-rotting-oranges) |
 | [1992-find-all-groups-of-farmland](https://github.com/Raja-r-art/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Simulation
 |  |
@@ -490,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/Raja-r-art/Leetcode/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/Raja-r-art/Leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Raja-r-art/Leetcode/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/Raja-r-art/Leetcode/tree/master/0994-rotting-oranges) |
 | [1992-find-all-groups-of-farmland](https://github.com/Raja-r-art/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Knapsack Problem
 |  |
